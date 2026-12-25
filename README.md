@@ -12,7 +12,7 @@ origin is the DexScreener price, and only once a contract address is set.
 ## Run it
 
 ```sh
-npm install
+npm ci
 npm run dev       # http://localhost:5173
 npm run build     # dist/
 ```
@@ -37,7 +37,7 @@ Then `npm run build` and deploy.
 The key art is the game's: Radbros #652, #4764, #3704 and #3710, with #723 on the street. The share card is
 `og/og.html` rendered with headless Chromium at 1200x630 into `public/og2.jpg` (`og.jpg` is the same image, kept for old links).
 
-## Licence
+## License
 
 Code: MIT ([LICENSE](LICENSE)). Art: Viral Public License ([LICENSE-ASSETS](LICENSE-ASSETS)).
 
