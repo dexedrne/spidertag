@@ -11,11 +11,16 @@ origin is the DexScreener price, and only once a contract address is set.
 
 ## Run it
 
+You need Node 22.12 or newer.
+
 ```sh
+git clone https://github.com/dexedrne/spidertag.git
+cd spidertag
 npm ci
-npm run dev       # http://localhost:5173
-npm run build     # dist/
+npm run dev
 ```
+
+Then open http://localhost:5173. `npm run build` puts the static site in `dist/`.
 
 `vite.config.js` fills the `<!-- slot -->` markers in `index.html` from the config at build time, so the
 shipped HTML has every link before any JS runs. `src/main.js` only does the copy button and the stats strip.
