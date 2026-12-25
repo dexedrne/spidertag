@@ -1,11 +1,24 @@
-# token.spidertag.vyvanse.beer
+# SPIDERTAG token page
 
-The page for **$SPIDERTAG**, the token for [SPIDERTAG](https://spidertag.vyvanse.beer), the Robinhood Chain game:
-web-slinger tag between Radbros, and its 1v1 wager matches, best of 3, for a stake. The game lives at
-spidertag.vyvanse.beer (its `/token` path redirects here); this page lives at https://token.spidertag.vyvanse.beer.
+The source of https://token.spidertag.vyvanse.beer, the page for **$SPIDERTAG**: the token for
+[SPIDERTAG](https://spidertag.vyvanse.beer), web-slinger tag between Radbros, and its 1v1 wager matches, best of 3, for a stake.
+The token isn't out yet, and the wager matches are a beta with test tokens on the Robinhood Chain testnet.
 
-A small static Vite site. No framework, no trackers, no cookies. The only thing it fetches from another
+Looking for the game? [Play it](https://spidertag.vyvanse.beer), or get its source in [radrun](https://github.com/dexedrne/radrun).
+
+This is a small static Vite site. No framework, no trackers, no cookies. The only thing it fetches from another
 origin is the DexScreener price, and only once a contract address is set.
+
+## Run it
+
+```sh
+npm install
+npm run dev       # http://localhost:5173
+npm run build     # dist/
+```
+
+`vite.config.js` fills the `<!-- slot -->` markers in `index.html` from the config at build time, so the
+shipped HTML has every link before any JS runs. `src/main.js` only does the copy button and the stats strip.
 
 ## Launch day
 
@@ -18,17 +31,6 @@ Everything token-shaped lives in one file, [`src/token.config.js`](src/token.con
 - `wager.showLink`: hides the wager link if set to `false`.
 
 Then `npm run build` and deploy.
-
-## Run it
-
-```sh
-npm install
-npm run dev       # http://localhost:5173
-npm run build     # dist/
-```
-
-`vite.config.js` fills the `<!-- slot -->` markers in `index.html` from the config at build time, so the
-shipped HTML has every link before any JS runs. `src/main.js` only does the copy button and the stats strip.
 
 ## Art
 
